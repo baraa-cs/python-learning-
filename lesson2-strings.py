@@ -1,0 +1,5 @@
+print("i love python \npython is very easy")
+print("hello" + "paraa")
+print("hello " + "paraa")
+print("hello" + " paraa")
+print("hello" + " " + "paraa")
